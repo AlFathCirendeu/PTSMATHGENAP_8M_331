@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<presentation availableOffline="1" guid="B7383005-B4F2-4BE9-8226-0A08961FD893" version="0">
+	<info>
+		<title>PTS MATH GENAP G8M</title>
+		<description/>
+	</info>
+	<files index="id27" thumbnail="id23" totalSize="3222537">
+		<file id="id0">data/apple-touch-icon.png</file>
+		<file id="id1">data/browsersupport.js</file>
+		<file id="id2">data/favicon.ico</file>
+		<file id="id3">data/fonts/fnt0.woff</file>
+		<file id="id4">data/fonts/fnt1.woff</file>
+		<file id="id5">data/fonts/fnt2.woff</file>
+		<file id="id6">data/fonts/fnt3.woff</file>
+		<file id="id7">data/html5-unsupported.html</file>
+		<file id="id8">data/images/080f-7985-c0db-bfe5.png</file>
+		<file id="id9">data/images/0abc-a6b7-e7a4-56f2.png</file>
+		<file id="id10">data/images/5c25-62b9-be93-96a7.png</file>
+		<file id="id11">data/images/img-00ba9008510b385b2ea7c3dfb6887a9c1bd73757.jpg</file>
+		<file id="id12">data/images/img-2c13c528f7a3e2c3f58770406327928e60978c5d.jpg</file>
+		<file id="id13">data/images/img-3e4b245ce88b02ad1bd52a9f6250d2214958caaf.jpg</file>
+		<file id="id14">data/images/img-7a4b889d50fe49839717eacd2668a73de06c8e98.jpg</file>
+		<file id="id15">data/images/img-909efd61a5c1b32679bc4a12594af9eb6d3e7c4e.jpg</file>
+		<file id="id16">data/images/img-a8659ad5e9b98919c144f3c733b6bb447c258e79.jpg</file>
+		<file id="id17">data/images/img-ac5c096b6af0adc69392a32909226d57d0caeae7.jpg</file>
+		<file id="id18">data/images/img-d0b95a644e892c73c43861cbb5b1fb801e51dab5.jpg</file>
+		<file id="id19">data/images/img-f659c0d05a483210935561ede1c98a7e15eda75d.jpg</file>
+		<file id="id20">data/images/img-fb405a0ca96c35b16eef93409f9078f98e4bfebb.jpg</file>
+		<file id="id21">data/ismplayer/app_store2x.png</file>
+		<file id="id22">data/ismplayer/play.svg</file>
+		<file id="id23">data/ismplayer/preview.png</file>
+		<file id="id24">data/ismplayer/style.css</file>
+		<file id="id25">data/ismplayer/style_mini.css</file>
+		<file id="id26">data/player.js</file>
+		<file id="id27">index.html</file>
+		<file id="id28">ismplayer.html</file>
+		<file id="id29">preview.png</file>
+	</files>
+</presentation>
+
